@@ -1,0 +1,29 @@
+<svg width="1200" height="146" viewBox="0 0 1200 146" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="1198" height="144" rx="14" fill="#0F172A" stroke="#334155" stroke-opacity="0.7" stroke-width="1.4" />
+
+  <!-- Stat 1 -->
+  <text x="64" y="56" fill="#38BDF8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="800">500+</text>
+  <text x="64" y="84" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">DSA Problems Solved</text>
+  <text x="64" y="108" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13">LeetCode Algorithms &amp; Data Structures</text>
+
+  <line x1="305" y1="26" x2="305" y2="120" stroke="#334155" stroke-opacity="0.6" stroke-width="1" />
+
+  <!-- Stat 2 -->
+  <text x="345" y="56" fill="#818CF8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="800">Top 5%</text>
+  <text x="345" y="84" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Amazon ML Challenge '26</text>
+  <text x="345" y="108" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13">30,000+ Teams · 90,000+ Candidates</text>
+
+  <line x1="615" y1="26" x2="615" y2="120" stroke="#334155" stroke-opacity="0.6" stroke-width="1" />
+
+  <!-- Stat 3 -->
+  <text x="655" y="56" fill="#34D399" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="800">2nd / 900+</text>
+  <text x="655" y="84" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">HackOut'26 (1st Runner-Up)</text>
+  <text x="655" y="108" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13">3,400+ Participants @ DAU · GreenArc</text>
+
+  <line x1="920" y1="26" x2="920" y2="120" stroke="#334155" stroke-opacity="0.6" stroke-width="1" />
+
+  <!-- Stat 4 -->
+  <text x="960" y="56" fill="#FBBF24" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="800">201</text>
+  <text x="960" y="84" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">GitHub Contributions</text>
+  <text x="960" y="108" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13">193 Commits · 16 Repositories</text>
+</svg>
