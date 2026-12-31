@@ -1,0 +1,74 @@
+<svg width="1200" height="290" viewBox="0 0 1200 290" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Deep Slate Base -->
+  <rect width="1200" height="290" rx="16" fill="#0F172A" />
+
+  <!-- Subtle Geometric Grid -->
+  <g stroke="#1E293B" stroke-width="1" stroke-opacity="0.55">
+    <line x1="0" y1="58" x2="1200" y2="58" />
+    <line x1="0" y1="116" x2="1200" y2="116" />
+    <line x1="0" y1="174" x2="1200" y2="174" />
+    <line x1="0" y1="232" x2="1200" y2="232" />
+    <line x1="200" y1="0" x2="200" y2="290" />
+    <line x1="400" y1="0" x2="400" y2="290" />
+    <line x1="600" y1="0" x2="600" y2="290" />
+    <line x1="800" y1="0" x2="800" y2="290" />
+    <line x1="1000" y1="0" x2="1000" y2="290" />
+  </g>
+
+  <circle cx="990" cy="140" r="175" fill="#1E293B" fill-opacity="0.45" />
+  <rect x="0.75" y="0.75" width="1198.5" height="288.5" rx="15.25" stroke="#334155" stroke-opacity="0.8" stroke-width="1.5" />
+
+  <!-- Neural/graph constellation -->
+  <g opacity="0.95">
+    <line x1="860" y1="74" x2="965" y2="48" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.8" />
+    <line x1="860" y1="74" x2="942" y2="145" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.8" />
+    <line x1="965" y1="48" x2="1072" y2="92" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.8" />
+    <line x1="942" y1="145" x2="1072" y2="92" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.8" />
+    <line x1="942" y1="145" x2="1035" y2="220" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.8" />
+    <line x1="1072" y1="92" x2="1130" y2="174" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.8" />
+    <line x1="1035" y1="220" x2="1130" y2="174" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.8" />
+    <line x1="835" y1="184" x2="942" y2="145" stroke="#64748B" stroke-opacity="0.55" stroke-width="1.8" />
+    <line x1="835" y1="184" x2="928" y2="242" stroke="#64748B" stroke-opacity="0.55" stroke-width="1.8" />
+    <line x1="928" y1="242" x2="1035" y2="220" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.8" />
+    <line x1="965" y1="48" x2="942" y2="145" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1.2" />
+    <line x1="1072" y1="92" x2="1035" y2="220" stroke="#34D399" stroke-opacity="0.3" stroke-width="1.2" />
+
+    <circle cx="860" cy="74" r="5.5" fill="#38BDF8" />
+    <circle cx="965" cy="48" r="6.5" fill="#818CF8" />
+    <circle cx="942" cy="145" r="8" fill="#38BDF8" />
+    <circle cx="942" cy="145" r="16" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.5" />
+    <circle cx="1072" cy="92" r="7" fill="#34D399" />
+    <circle cx="1130" cy="174" r="5.5" fill="#38BDF8" />
+    <circle cx="1035" cy="220" r="6.5" fill="#818CF8" />
+    <circle cx="835" cy="184" r="5" fill="#94A3B8" />
+    <circle cx="928" cy="242" r="5" fill="#34D399" />
+  </g>
+
+  <!-- Eyebrow badge -->
+  <rect x="64" y="40" width="420" height="30" rx="15" fill="#1E293B" stroke="#334155" stroke-width="1.2" />
+  <circle cx="83" cy="55" r="4.5" fill="#34D399" />
+  <text x="97" y="59.5" fill="#E2E8F0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">M.Tech ICT (ML) &amp; TA @ Dhirubhai Ambani University</text>
+
+  <!-- Hero Title -->
+  <text x="64" y="122" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.8">Virajkumar Patel</text>
+
+  <!-- 3-tone Accent Divider -->
+  <rect x="64" y="138" width="90" height="4" rx="2" fill="#38BDF8" />
+  <rect x="160" y="138" width="68" height="4" rx="2" fill="#818CF8" />
+  <rect x="234" y="138" width="50" height="4" rx="2" fill="#34D399" />
+
+  <!-- Subtitle -->
+  <text x="64" y="176" fill="#CBD5E1" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">Applied AI  ·  Multimodal LLM / RAG Systems  ·  Scalable Cloud Backends</text>
+
+  <!-- Highlight Pills -->
+  <g transform="translate(64, 210)">
+    <rect x="0" y="0" width="228" height="36" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.3" />
+    <text x="16" y="22.5" fill="#E0F2FE" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">HackOut'26 · 1st Runner-Up</text>
+
+    <rect x="242" y="0" width="246" height="36" rx="8" fill="#1E293B" stroke="#818CF8" stroke-opacity="0.65" stroke-width="1.3" />
+    <text x="258" y="22.5" fill="#E0E7FF" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Amazon ML '26 · Top 5% / 30K+</text>
+
+    <rect x="502" y="0" width="186" height="36" rx="8" fill="#1E293B" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.3" />
+    <text x="518" y="22.5" fill="#D1FAE5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">GATE '26 · AIR 6,499</text>
+  </g>
+</svg>
