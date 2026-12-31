@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/virajkumar-/">LinkedIn</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://leetcode.com/u/virajbpatel/">LeetCode (500+ Solved)</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:virajpatel2204@gmail.com">virajpatel2204@gmail.com</a>
+  <a href="https://www.linkedin.com/in/virajkumar-/"><img src="https://img.shields.io/badge/LinkedIn-virajkumar---161B22?style=flat-square&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/virajbpatel/"><img src="https://img.shields.io/badge/LeetCode-500%2B_Solved-161B22?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
+  <a href="mailto:virajpatel2204@gmail.com"><img src="https://img.shields.io/badge/Email-virajpatel2204@gmail.com-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="https://greenarc-r2qd.vercel.app"><img src="https://img.shields.io/badge/Live-GreenArc-161B22?style=flat-square&logo=vercel&logoColor=white" alt="GreenArc" /></a>
+  <a href="https://acpc-choice-filling-predictor.onrender.com"><img src="https://img.shields.io/badge/Live-CampusArc-161B22?style=flat-square&logo=render&logoColor=46E3B7" alt="CampusArc" /></a>
 </p>
 
 ---
@@ -80,7 +80,34 @@ M.Tech student in ICT (Machine Learning) at **Dhirubhai Ambani University (forme
 
 ---
 
-### Technical Skills
+### Product Preview — GreenArc
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://greenarc-r2qd.vercel.app">
+        <img src="https://raw.githubusercontent.com/VirajBPatel22/greenarc/main/docs/media/dashboard.png" alt="GreenArc Facility Overview" width="100%" />
+      </a>
+      <br />
+      <sub><strong>Facility Overview &amp; MACC Telemetry</strong></sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://greenarc-r2qd.vercel.app">
+        <img src="https://raw.githubusercontent.com/VirajBPatel22/greenarc/main/docs/media/screens/advisor.jpg" alt="GreenArc Circular Advisor RAG" width="100%" />
+      </a>
+      <br />
+      <sub><strong>Grounded RAG Circular Advisor</strong></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Technical Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,ts,java,pytorch,tensorflow,sklearn,opencv,fastapi,flask,nodejs,aws,terraform,docker,kubernetes,postgres,mysql,git&theme=dark&perline=9" alt="Tech Stack Icons" />
+</p>
 
 | Area | Stack |
 | :--- | :--- |
@@ -92,7 +119,11 @@ M.Tech student in ICT (Machine Learning) at **Dhirubhai Ambani University (forme
 
 ---
 
-### Problem Solving
+### Activity & Problem Solving
+
+<p align="center">
+  <img src="assets/activity.svg" alt="GitHub Activity & Commit Pulse" width="100%" />
+</p>
 
 <p align="center">
   <a href="https://leetcode.com/u/virajbpatel/">
