@@ -80,29 +80,6 @@ M.Tech student in ICT (Machine Learning) at **Dhirubhai Ambani University (forme
 
 ---
 
-### Product Preview — GreenArc
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://greenarc-r2qd.vercel.app">
-        <img src="https://raw.githubusercontent.com/VirajBPatel22/greenarc/main/docs/media/dashboard.png" alt="GreenArc Facility Overview" width="100%" />
-      </a>
-      <br />
-      <sub><strong>Facility Overview &amp; MACC Telemetry</strong></sub>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://greenarc-r2qd.vercel.app">
-        <img src="https://raw.githubusercontent.com/VirajBPatel22/greenarc/main/docs/media/screens/advisor.jpg" alt="GreenArc Circular Advisor RAG" width="100%" />
-      </a>
-      <br />
-      <sub><strong>Grounded RAG Circular Advisor</strong></sub>
-    </td>
-  </tr>
-</table>
-
----
-
 ### Technical Stack
 
 <p align="center">
@@ -119,11 +96,7 @@ M.Tech student in ICT (Machine Learning) at **Dhirubhai Ambani University (forme
 
 ---
 
-### Activity & Problem Solving
-
-<p align="center">
-  <img src="assets/activity.svg" alt="GitHub Activity & Commit Pulse" width="100%" />
-</p>
+### Problem Solving
 
 <p align="center">
   <a href="https://leetcode.com/u/virajbpatel/">
