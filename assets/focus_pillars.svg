@@ -1,0 +1,25 @@
+<svg width="1200" height="162" viewBox="0 0 1200 162" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Card 1 -->
+  <rect x="1" y="1" width="386" height="160" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5" />
+  <rect x="24" y="22" width="48" height="4" rx="2" fill="#38BDF8" />
+  <text x="24" y="54" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">Applied ML &amp; Computer Vision</text>
+  <text x="24" y="84" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14">Document digitization, OCR, detection &amp; tabular ML</text>
+  <text x="24" y="106" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14">pipelines built for real-world noise and scale.</text>
+  <text x="24" y="138" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">PyTorch · TensorFlow · OpenCV · YOLOv11</text>
+
+  <!-- Card 2 -->
+  <rect x="407" y="1" width="386" height="160" rx="14" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.5" />
+  <rect x="430" y="22" width="48" height="4" rx="2" fill="#818CF8" />
+  <text x="430" y="54" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">LLMs, RAG &amp; Multimodal AI</text>
+  <text x="430" y="84" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14">Grounded retrieval advisors, multi-model failover,</text>
+  <text x="430" y="106" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14">voice-to-graph workflows, and zero-hallucination AI.</text>
+  <text x="430" y="138" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">RAG · Vector DBs · MCP · LoRA/PEFT · Eval</text>
+
+  <!-- Card 3 -->
+  <rect x="813" y="1" width="386" height="160" rx="14" fill="#0F172A" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.5" />
+  <rect x="836" y="22" width="48" height="4" rx="2" fill="#34D399" />
+  <text x="836" y="54" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">Cloud &amp; System Architecture</text>
+  <text x="836" y="84" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14">Elastic auto-scaling, streaming backends, IaC, and</text>
+  <text x="836" y="106" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14">low-latency APIs benchmarked under load.</text>
+  <text x="836" y="138" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">FastAPI · AWS · Terraform · Docker · k6</text>
+</svg>
